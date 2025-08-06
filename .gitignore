@@ -1,0 +1,7 @@
+*__pycache__*
+*.pyc
+*outputs/*
+*multirun*
+*vscode*
+.venv
+*.egg-info
